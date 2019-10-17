@@ -2,5 +2,7 @@
 ## Introducción
 ### En el informe que se da a presentar a continuación, se da muestra de las primeras formas básicas del funcionamiento de Arduino, y como este es utilizado para el uso del encendido/apagado de un led, mediante un circuito eléctrico simple y código aportados por Arduino (placa protoboard, resistencia de 1 kohm, Arduino uno basic), ademas de lograr cambiar el nivel de potencia de encendido y apagado de led ya mencionado con un potenciometro que es integrado al circuito eléctrico anteriormente hecho, también haciendo usando de códigos modificados de Arduino. 
 ## Metodología Experimental
-### Se da comienzo con la experiencia con una breve explicación por parte del profesor a cargo de la experiencia con respecto al uso del programa arduino, y la forma en la cual se usa los códigos básicos, que para el caso especifico de la experiencia es encendido/apagado de un led. 
+### Se da comienzo con la experiencia con una breve explicación por parte del profesor a cargo con respecto al uso del programa arduino, y la forma en la cual se usa los códigos básicos, que para el caso especifico de la experiencia es encendido/apagado de un led. Para esto, el primer circuito que se construye esta formado por un arduino conectado a pc mediante usb, placa protoboard, resistencia de 1kohm y una luz led roja. mediante codigo base de arduino, se genera el encendido y apagado de luz led, generando un delay mediante el codigo de programa en los milisegundos en la etapa del encendido y apagado del led; a continuacion se observa montaje de primer circuito trabajado. 
+
+![Fig. 1. ](https://www.facebook.com/photo.php?fbid=10215864695711634&set=a.1039311824375&type=3&theater)
  
