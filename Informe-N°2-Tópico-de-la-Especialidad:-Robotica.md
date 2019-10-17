@@ -7,5 +7,5 @@
 ![Fig 1 ](https://scontent.fscl15-1.fna.fbcdn.net/v/t1.0-9/72721471_10215864695751635_2137076156262776832_n.jpg?_nc_cat=103&_nc_oc=AQmnJqqGwCY8oasfIHeBdQBqsaX1ba4NpECKIiYZfoiAn-yKgVDEjEJ9Z3iiKwrDn7g&_nc_ht=scontent.fscl15-1.fna&oh=4da570ecd5dc73a87357cc2f4a7f6a57&oe=5E1FDEB1)
 Figura 1. 
 
-### , generando un delay mediante el codigo de programa en los milisegundos en la etapa del encendido y apagado del led
+###A continuación, se realiza una modificación al código utilizado en el circuito de imagen 1 generando un delay mediante el codigo de programa en los milisegundos en la etapa del encendido y apagado del led
  
