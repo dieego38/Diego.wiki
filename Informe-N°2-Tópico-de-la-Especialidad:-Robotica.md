@@ -9,7 +9,10 @@ Figura 1.
 
 ### A continuación, se realiza una modificación al código utilizado en el circuito de figura 1, luego que se lograra realizar la función básica de encendido y apagado de luz led, así se instala un ciclo "for" en el código, el cual provocara un ciclo continuo de encendido y apagado que genera mas lentitud y rapidez esta función, según se desea. para el caso de esta experiencia se que genera mas rapidez en el encendido y apagado de la luz led, o sea, reducción de los milisegundos ya mencionados.  
 
+
+### En relación a todo lo descrito anteriormente, se adjunta el link código con los distintos ajustes que se les realizo para poder llegar a los descrito anteriormente. 
+
 ![Fig 2](https://scontent.fscl15-1.fna.fbcdn.net/v/t1.0-9/71914526_10215865953583080_6346359271319404544_n.jpg?_nc_cat=110&_nc_oc=AQnc9ATQ70cVbsyWNYMIqqTTp7q78dCCAiDRbLCqvIEqNBr-tzNzagnMyGQVeq3aJr0&_nc_ht=scontent.fscl15-1.fna&oh=e7309ef3602852f9a17e0b7819a0b850&oe=5E2B3892)
 Figura 2.
- 
+
  
