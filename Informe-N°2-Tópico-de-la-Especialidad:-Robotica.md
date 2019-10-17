@@ -5,4 +5,7 @@
 ### Se da comienzo con la experiencia con una breve explicación por parte del profesor a cargo con respecto al uso del programa arduino, y la forma en la cual se usa los códigos básicos, que para el caso especifico de la experiencia es encendido/apagado de un led. Para esto, el primer circuito que se construye esta formado por un arduino conectado a pc mediante usb, placa protoboard, resistencia de 1kohm y una luz led roja. mediante codigo base de arduino, se genera el encendido y apagado de luz led, generando un delay mediante el codigo de programa en los milisegundos en la etapa del encendido y apagado del led; a continuacion se observa montaje de primer circuito trabajado. 
 
 ![Fig 1 ](https://scontent.fscl15-1.fna.fbcdn.net/v/t1.0-9/72721471_10215864695751635_2137076156262776832_n.jpg?_nc_cat=103&_nc_oc=AQmnJqqGwCY8oasfIHeBdQBqsaX1ba4NpECKIiYZfoiAn-yKgVDEjEJ9Z3iiKwrDn7g&_nc_ht=scontent.fscl15-1.fna&oh=4da570ecd5dc73a87357cc2f4a7f6a57&oe=5E1FDEB1)
+Figura 1. 
+
+
  
