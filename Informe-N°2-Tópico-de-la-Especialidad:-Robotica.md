@@ -12,10 +12,10 @@ Figura 1.
 
 ### En relación a todo lo descrito anteriormente, se adjunta el link código con los distintos ajustes que se les realizo para poder llegar a los descrito anteriormente. 
 
-### Para dar por finalizada la experiencia, se realiza un segundo montaje de circuito eléctrico para estudiar, el cual se diferencia del primero en la instalación de un potenciometro en serie en placa protoboard, el cual habilita la opcion de aumentar o disminuir la potencia lumínica de la luz LED. 
+### Para dar por finalizada la experiencia, se realiza un segundo montaje de circuito eléctrico para estudiar, el cual se diferencia del primero en la instalación de un potenciometro en serie en placa protoboard, el cual habilita la opcion de aumentar o disminuir la potencia lumínica de la luz LED según lo que se desee. 
 
 ![Fig 2](https://scontent.fscl15-1.fna.fbcdn.net/v/t1.0-9/71914526_10215865953583080_6346359271319404544_n.jpg?_nc_cat=110&_nc_oc=AQnc9ATQ70cVbsyWNYMIqqTTp7q78dCCAiDRbLCqvIEqNBr-tzNzagnMyGQVeq3aJr0&_nc_ht=scontent.fscl15-1.fna&oh=e7309ef3602852f9a17e0b7819a0b850&oe=5E2B3892)
 Figura 2.
 
-
+Complementario a lo descrito anteriormente, se dan a presentar la imagen de los 2 diagramas de los circuitos eléctricos que fueron estudiados en la experiencia. La imagen que se exhibe a continuación 
  
