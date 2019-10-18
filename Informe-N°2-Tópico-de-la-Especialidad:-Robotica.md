@@ -11,7 +11,9 @@ Figura 1.
 ### A continuación, se realiza una modificación al código utilizado en el circuito de figura 1, luego que se lograra realizar la función básica de encendido y apagado de luz led, así se instala un ciclo "for" en el código, el cual provocara un ciclo continuo de encendido y apagado que genera mas lentitud y rapidez esta función, según se desea. para el caso de esta experiencia se que genera mas rapidez en el encendido y apagado de la luz led, o sea, reducción de los milisegundos ya mencionados.  
 
 
-### En relación a todo lo descrito anteriormente, se adjunta el link código con los distintos ajustes que se les realizo para poder llegar a los descrito anteriormente. 
+### En relación a todo lo descrito anteriormente, se adjunta el link  del código con los distintos ajustes que se les realizo para poder llegar a los descrito anteriormente. 
+
+https://github.com/dieego38/Diego/blob/master/C%C3%B3digo%20Informe%20N%C2%B02
 
 ### Para dar por finalizada la experiencia, se realiza un segundo montaje de circuito eléctrico para estudiar, el cual se diferencia del primero en la instalación de un potenciometro en serie en placa protoboard, el cual habilita la opcion de aumentar o disminuir la potencia lumínica de la luz LED según lo que se desee. 
 
