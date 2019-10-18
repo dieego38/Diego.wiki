@@ -34,5 +34,5 @@ Figura 3.
 Figura 4.
 
 ## Que es una protoboard y como funciona
-### Los protoboard son pequeñas tablas con perforaciones en toda su área, en las cuales se colocan diversos componentes electrónicos, se distinguen por tener filas y columnas con lo que se puede saber en que ubicación posicionar cada pieza, también cuentan con 2 rieles a los lados, los cuales se usaran como las lineas Positivas y Negativas de nuestro circuito.
- 
+### Los protoboard son pequeñas tablas con perforaciones en toda su área, en las cuales se colocan diversos componentes electrónicos, se distinguen por tener filas y columnas con lo que se puede saber en que ubicación posicionar cada pieza, también cuentan con 2 rieles a los lados, los cuales se usaran como las lineas positivas y negativas de nuestro circuito.
+
